@@ -1,3 +1,7 @@
+## [v2.2.13](https://github.com/k1LoW/trivy-db-to/compare/v2.2.12...v2.2.13) - 2026-12-13
+
+- chore(deps): bump github.com/klauspost/compress from 1.19.2 to 1.20.2 by @dependabot[bot] in https://github.com/k1LoW/trivy-db-to/pull/165
+
 ## [v2.2.12](https://github.com/k1LoW/trivy-db-to/compare/v2.2.11...v2.2.12) - 2026-11-18
 
 - chore(deps): bump github.com/go-jose/go-jose/v4 from 4.1.4 to 4.1.6 by @dependabot[bot] in https://github.com/k1LoW/trivy-db-to/pull/155
