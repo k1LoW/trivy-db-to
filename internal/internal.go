@@ -244,6 +244,12 @@ func dbOpen(dsn string) (*sql.DB, string, error) {
 	if u.Driver == "sqlite3" {
 		u.Driver = "sqlite"
 	}
+	// dburl resolves PostgreSQL URLs to pgx. Switching to pgx would change how
+	// query parameters are encoded, and lib/pq accepts the URL form DSN as is.
+	// dburl.GenPq is not used because it drops the per scheme default ports.
+	if u.Driver == "pgx" {
+		u.Driver = "postgres"
+	}
 	db, err := sql.Open(u.Driver, u.DSN)
 	if err != nil {
 		return nil, "", err
