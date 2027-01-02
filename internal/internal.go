@@ -241,12 +241,19 @@ func dbOpen(dsn string) (*sql.DB, string, error) {
 	if err != nil {
 		return nil, "", err
 	}
-	if u.Driver == "sqlite3" {
+	switch u.Driver {
+	case "sqlite3":
 		u.Driver = "sqlite"
+	case "postgres":
+		// dburl still resolves pq:// to lib/pq's driver name; pgx is the only PostgreSQL driver registered.
+		u.Driver = "pgx"
 	}
 	db, err := sql.Open(u.Driver, u.DSN)
 	if err != nil {
 		return nil, "", err
+	}
+	if u.Driver == "pgx" {
+		return db, "postgres", nil
 	}
 	return db, u.Driver, nil
 }
