@@ -1,3 +1,9 @@
+## [v2.2.14](https://github.com/k1LoW/trivy-db-to/compare/v2.2.13...v2.2.14) - 2027-01-02
+
+- fix: switch the PostgreSQL driver to pgx by @k1LoW in https://github.com/k1LoW/trivy-db-to/pull/169
+- chore(deps): bump Songmu/tagpr from 1.22.0 to 1.22.1 in the dependencies group by @dependabot[bot] in https://github.com/k1LoW/trivy-db-to/pull/168
+- chore(deps): bump the dependencies group across 1 directory with 7 updates by @dependabot[bot] in https://github.com/k1LoW/trivy-db-to/pull/167
+
 ## [v2.2.13](https://github.com/k1LoW/trivy-db-to/compare/v2.2.12...v2.2.13) - 2026-12-21
 
 - chore(deps): bump github.com/klauspost/compress from 1.19.2 to 1.20.2 by @dependabot[bot] in https://github.com/k1LoW/trivy-db-to/pull/165
